@@ -31,15 +31,11 @@
 
 ## Description
 
-Automated machine learning pipelines for short-term (up to 48 hours ahead) energy load forecasting.
+OpenSTEF provides automated machine learning pipelines that forecast energy load at specific locations up to two weeks ahead.
 
 ## Overview
 
-OpenSTEF (Short-Term Energy Forecasting) provides automated machine learning pipelines that forecast energy load at specific locations up to 48 hours ahead. Given a time series of measured load, OpenSTEF combines it with external predictors — weather forecasts, market prices, and typical demand profiles — to produce probabilistic forecasts with confidence intervals. The system handles the full workflow from data validation through feature engineering, model training, forecasting, and evaluation, requiring minimal data science expertise to operate. For electricity grid applications, OpenSTEF includes dedicated solar and wind generation forecasting modules whose outputs feed into the load prediction pipeline as input features, accounting for behind-the-meter generation impact on net load.
-
-Accurate short-term load forecasts are essential for managing congested distribution grids. As electrification and distributed generation push grid assets closer to their limits, operators need to anticipate overloads hours or days ahead to take preventive action — whether through flexibility markets, redispatch, or curtailment. Without reliable forecasts, operators must either over-build the grid or react to congestion after it occurs. OpenSTEF enables proactive congestion management by providing forecasts at individual substations and feeder routes, allowing operators to identify where and when capacity limits will be exceeded and initiate market-based responses in time.
-
-OpenSTEF is deployed in production at Alliander (the largest Dutch DSO), where it delivers operational forecasts at hundreds of grid locations. At Alliander, OpenSTEF is part of the "Grid-as-a-Service" congestion management pipeline: OpenSTEF forecasts load, Power Grid Model performs network calculations to identify congestion, and Shapeshifter coordinates flexibility market responses to resolve it. Beyond electricity grids, Sigholm uses OpenSTEF as the forecasting engine for its Aurora by Sigholm platform, which optimizes district heating and combined heat and power production across Sweden, Norway, and Finland — demonstrating the framework's adaptability to thermal energy systems.
+OpenSTEF is collaboratively developed by a growing community of grid operators, technology vendors, researchers, and energy-sector experts, and is hosted at LF Energy. It generates probabilistic forecasts for hours to days ahead for any given energy signal, enabling grid operators, energy companies, and researchers to anticipate congestion, support grid safety analysis, and optimize flexible assets. The latest release, OpenSTEF 4, introduces a fully redesigned modular architecture that broadens the range of forecasting applications and reduces implementation effort.
 
 ## Technical Profile
 
@@ -53,15 +49,16 @@ Enables grid operators to forecast load at substations and feeder routes without
 
 ### Key Capabilities
 
-- Probabilistic forecasts with configurable confidence intervals, enabling risk-based operational decisions
-- Supports multiple ML model types (XGBoost, LightGBM, linear regression, ARIMA) — model selection can be tuned per use case (e.g., linear models for congestion peak detection, XGBoost for general accuracy)
-- Solar and wind generation forecasting modules that feed into the load prediction pipeline, accounting for behind-the-meter generation impact on net load
-- Energy splitting: decomposes net load forecasts into solar, wind, and demand components at locations lacking component-level historical data (DAZLS zero-shot learning technique)
-- Automated model training, evaluation, and retraining with performance verification before deployment
-- Input data validation with detection of flatliners, missing data, and anomalies
-- Automated feature engineering from weather, market, calendar, and lagged load data
-- Fallback forecast strategies ensuring a forecast is always available, with fallback status labeled for auditability
-- Containerized, cloud-native architecture with a reference implementation for rapid deployment
+- Data preprocessing, feature engineering, model training, inference and evaluation
+- Probabilistic output: forecasts include uncertainty bands, not just point estimates
+- Self-correcting: the forecasts adapt as grid conditions and consumption patterns evolve
+- Includes effective backtesting tooling through OpenSTEF-BEAM
+- Plug-and-play architecture: extend or replace components without rebuilding the full pipeline
+- Compatible with any IT infrastructure environment
+- High forecasting performance including ensemble and foundation models
+- Grid operations: congestion management, grid safety analysis, asset optimization
+- Trading, flexibility optimization, and other forecasting-driven use cases
+- Thermal systems: district heating and combined heat and power
 
 ### Relevant Standards
 
@@ -113,12 +110,13 @@ Production
 
 ### Supporting / Adopting Organizations
 
-- Alliander (primary developer; production user — operational forecasts at hundreds of grid locations)
+- Alliander (primary developer; production user — operational forecasts at thousands of grid locations)
 - Sigholm (production user — forecasting engine for Aurora by Sigholm district heating optimization platform; as of December 2025, serving ~40% of Sweden's district heating production)
-- RTE (French TSO; active contributor)
+- SIA & Partners (contributor and support provider)
+- RTE (contributor)
 - RTE International (contributor)
-- Firan (contributor)
-- Shell (community participant)
+- E.ON (production user)
+- Stedin (Production user)
 
 ## Learn More
 
