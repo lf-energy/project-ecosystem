@@ -1,6 +1,6 @@
 # OpenSTEF
 
-**Last Updated:** 2026-03-13
+**Last Updated:** 2026-12-02
 
 ## Table of Contents
 
@@ -17,21 +17,17 @@
 ## Basic Info
 
 - LF Energy webpage: https://lfenergy.org/projects/openstef/
-- Website:
+- Website:	https://openstef.energy/
 - Code: https://github.com/OpenSTEF
 - Documentation:
 	- Code: https://openstef.github.io/openstef/index.html
- 	- Community: https://lf-energy.atlassian.net/wiki/spaces/OS/overview?homepageId=32276506
-- Calendar:
-	- Community meetings: https://lf-energy.atlassian.net/wiki/spaces/OS/pages/32278358/OpenSTEF+four-weekly+community+meeting
- 	- Co-coding sessions: https://lf-energy.atlassian.net/wiki/spaces/OS/pages/919437342/OpenSTEF+Co-coding+Sessions
-  	- TSC meetings: https://lf-energy.atlassian.net/wiki/spaces/OS/pages/32278002/OpenSTEF+Technical+Steering+Committee and https://zoom-lfx.platform.linuxfoundation.org/meetings/openstef?view=month
-- LinkedIn:
+ 	- Community: https://lf-energy.atlassian.net/wiki/x/VofsAQ
+- Calendar:	https://zoom-lfx.platform.linuxfoundation.org/meetings/openstef?view=month
+- LinkedIn:	https://www.linkedin.com/showcase/openstef/
 - Community:
-	- Mailing List:
+	- Mailing List:	https://lists.lfenergy.org/g/openstef
 	- Slack: https://lfenergy.slack.com/archives/C04P56MSM40
 - LFX Insights: https://insights.linuxfoundation.org/project/openstef
-- Other:
 
 ## Description
 
