@@ -137,4 +137,4 @@ Production
 
 OpenSTEF originated at Alliander to address an acute operational need: the Netherlands faces severe grid congestion, with transmission capacity unavailable or under congestion management across most of the country for both consumption and generation connections. Forecasting is the prerequisite for all market-based congestion management approaches — operators must predict overloads before they occur to activate flexibility through bilateral agreements, redispatch markets, or curtailment. This regulatory and operational context (particularly relevant in the Netherlands but increasingly across Europe) is the primary adoption driver.
 
-The project's architecture separates the core ML library (`openstef`) from the database connector (`openstef-dbc`) and a reference implementation (`openstef-reference`) that includes database schemas, a Grafana dashboard, and deployment tooling. This modularity allows adopters like Sigholm to embed OpenSTEF's forecasting engine into their own platforms while using entirely different data infrastructure and domain applications. All components are licensed under MPL-2.0.
+All components are licensed under MPL-2.0.
