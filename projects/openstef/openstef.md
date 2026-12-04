@@ -112,7 +112,7 @@ Production
 
 - Alliander (user — see use case below)
 - Sigholm (support provider and software vendor — see use case below)
-- SIA & Partners (support provider)
+- SIA (support provider)
 - RTE (user)
 - RTE International (support provider)
 - E.ON (user)
