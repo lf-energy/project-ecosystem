@@ -56,13 +56,9 @@ Enables grid operators to forecast load at substations and feeder routes without
 - Plug-and-play architecture: extend or replace components without rebuilding the full pipeline
 - Compatible with any IT infrastructure environment
 - High forecasting performance including ensemble and foundation models
-- Grid operations: congestion management, grid safety analysis, asset optimization
-- Trading, flexibility optimization, and other forecasting-driven use cases
-- Thermal systems: district heating and combined heat and power
 
 ### Relevant Standards
-
-None. OpenSTEF is an ML forecasting framework and does not directly implement grid communication or data model standards.
+- ONNX - an open standard for portable and interoperable machine learning model deployment across frameworks and platforms.
 
 ## Grid Context
 
