@@ -110,13 +110,13 @@ Production
 
 ### Supporting / Adopting Organizations
 
-- Alliander (primary developer; production user — operational forecasts at thousands of grid locations)
-- Sigholm (production user — forecasting engine for Aurora by Sigholm district heating optimization platform; as of December 2025, serving ~40% of Sweden's district heating production)
-- SIA & Partners (contributor and support provider)
-- RTE (contributor)
-- RTE International (contributor)
-- E.ON (production user)
-- Stedin (Production user)
+- Alliander (user — see use case below)
+- Sigholm (support provider and software vendor — see use case below)
+- SIA & Partners (support provider)
+- RTE (user)
+- RTE International (support provider)
+- E.ON (user)
+- Stedin (user)
 
 ## Learn More
 
